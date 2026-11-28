@@ -6,7 +6,7 @@ app.use(express.static("public"));
 
 //Homepage route
 app.get("/", (req, res)=>{
-    res.sendFile(path.join(__dirname, "CamelHome.html"))
+    res.sendFile(path.join(__dirname, "index.html"))
 });
 
 // course page route
